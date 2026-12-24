@@ -1,0 +1,1996 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Fina Trucking – Sistem Keuangan Siap Pakai Khusus Trucking & Ekspedisi</title>
+  <meta name="description" content="Tahu untung tiap truk dan tiap ritase tanpa lembur rekap Excel. Sistem keuangan trucking siap pakai, sekali bayar, tanpa langganan. Harga promo Rp145.000 untuk 30 pembeli pertama." />
+
+  <!-- ============================================================
+       KODE META PIXEL (ID: 4585765105000870)
+       Test Event Code: TEST35357
+       ============================================================ -->
+  <script>
+    !function(f,b,e,v,n,t,s)
+    {if(f.fbq)return;n=f.fbq=function(){n.callMethod?
+    n.callMethod.apply(n,arguments):n.queue.push(arguments)};
+    if(!f._fbq)f._fbq=n;n.push=n;n.loaded=!0;n.version='2.0';
+    n.queue=[];t=b.createElement(e);t.async=!0;
+    t.src=v;s=b.getElementsByTagName(e)[0];
+    s.parentNode.insertBefore(t,s)}(window, document,'script',
+    'https://connect.facebook.net/en_US/fbevents.js');
+    fbq('init', '4585765105000870');
+    fbq('track', 'PageView', {}, { test_event_code: 'TEST35357' });
+  </script>
+  <noscript><img height="1" width="1" style="display:none" src="https://www.facebook.com/tr?id=4585765105000870&ev=PageView&noscript=1"/></noscript>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+
+  <style>
+    /* ===== RESET & BASE ===== */
+    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+    :root {
+      --navy:    #0D1B2A;
+      --navy2:   #1A2E45;
+      --navy3:   #243B55;
+      --accent:  #F5A623;
+      --accent2: #E8940D;
+      --white:   #FFFFFF;
+      --gray50:  #F8F9FA;
+      --gray100: #EEF0F3;
+      --gray300: #BDC3CB;
+      --gray500: #6C7580;
+      --gray700: #3D4451;
+      --green:   #2ECC71;
+      --red:     #E74C3C;
+      --radius:  12px;
+      --radius-lg: 20px;
+      --shadow:  0 4px 24px rgba(0,0,0,0.12);
+      --shadow-lg: 0 8px 40px rgba(0,0,0,0.18);
+      --font: 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif;
+      --transition: 0.25s ease;
+    }
+
+    html { scroll-behavior: smooth; }
+
+    body {
+      font-family: var(--font);
+      font-size: 16px;
+      line-height: 1.6;
+      color: var(--gray700);
+      background: var(--white);
+      overflow-x: hidden;
+    }
+
+    /* ===== ACCESSIBILITY ===== */
+    :focus-visible { outline: 3px solid var(--accent); outline-offset: 3px; }
+    .sr-only { position:absolute; width:1px; height:1px; overflow:hidden; clip:rect(0,0,0,0); }
+
+    @media (prefers-reduced-motion: reduce) {
+      *, *::before, *::after { animation-duration: 0.01ms !important; transition-duration: 0.01ms !important; }
+    }
+
+    /* ===== TYPOGRAPHY ===== */
+    h1, h2, h3, h4 { font-weight: 800; line-height: 1.2; color: var(--navy); }
+    h1 { font-size: clamp(1.75rem, 5vw, 3rem); }
+    h2 { font-size: clamp(1.4rem, 3.5vw, 2.2rem); }
+    h3 { font-size: clamp(1.1rem, 2.5vw, 1.4rem); }
+    p  { font-size: clamp(0.95rem, 2vw, 1.05rem); }
+
+    /* ===== LAYOUT ===== */
+    .container { max-width: 900px; margin: 0 auto; padding: 0 20px; }
+    .section { padding: 64px 0; }
+    .section--dark { background: var(--navy); color: var(--white); }
+    .section--dark h2, .section--dark h3 { color: var(--white); }
+    .section--gray { background: var(--gray50); }
+
+    .section-label {
+      display: inline-block;
+      font-size: 0.75rem;
+      font-weight: 700;
+      letter-spacing: 0.1em;
+      text-transform: uppercase;
+      color: var(--accent);
+      background: rgba(245,166,35,0.12);
+      padding: 4px 12px;
+      border-radius: 100px;
+      margin-bottom: 12px;
+    }
+    .section--dark .section-label {
+      background: rgba(245,166,35,0.2);
+    }
+
+    .text-center { text-align: center; }
+    .text-accent { color: var(--accent); }
+
+    /* ===== BUTTONS ===== */
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 8px;
+      min-height: 52px;
+      padding: 14px 28px;
+      border-radius: var(--radius);
+      font-family: var(--font);
+      font-size: 1rem;
+      font-weight: 700;
+      text-decoration: none;
+      cursor: pointer;
+      border: none;
+      transition: transform var(--transition), box-shadow var(--transition), background var(--transition);
+      white-space: nowrap;
+    }
+    .btn:active { transform: scale(0.97); }
+
+    .btn-primary {
+      background: var(--accent);
+      color: var(--navy);
+      box-shadow: 0 4px 20px rgba(245,166,35,0.4);
+    }
+    .btn-primary:hover { background: var(--accent2); box-shadow: 0 6px 28px rgba(245,166,35,0.55); transform: translateY(-2px); }
+
+    .btn-wa {
+      background: #25D366;
+      color: var(--white);
+      box-shadow: 0 4px 20px rgba(37,211,102,0.3);
+    }
+    .btn-wa:hover { background: #1ebe5a; transform: translateY(-2px); }
+
+    .btn-outline {
+      background: transparent;
+      border: 2px solid var(--accent);
+      color: var(--accent);
+    }
+    .btn-outline:hover { background: var(--accent); color: var(--navy); }
+
+    .btn-full { width: 100%; }
+    .btn-lg { font-size: 1.1rem; padding: 18px 32px; min-height: 60px; border-radius: 14px; }
+
+    /* Pulse animation for primary CTA */
+    @keyframes pulse-cta {
+      0%, 100% { box-shadow: 0 4px 20px rgba(245,166,35,0.4); }
+      50%       { box-shadow: 0 4px 32px rgba(245,166,35,0.75); }
+    }
+    .btn-primary { animation: pulse-cta 2.5s ease-in-out infinite; }
+    .btn-primary:hover { animation: none; }
+
+    /* ===== FADE-IN ANIMATION ===== */
+    .fade-in {
+      opacity: 0;
+      transform: translateY(28px);
+      transition: opacity 0.55s ease, transform 0.55s ease;
+    }
+    .fade-in.visible {
+      opacity: 1;
+      transform: translateY(0);
+    }
+
+    /* ===== 1. TOP BAR ===== */
+    #top-bar {
+      background: var(--navy);
+      color: var(--white);
+      text-align: center;
+      padding: 10px 16px;
+      font-size: 0.875rem;
+      font-weight: 600;
+      position: sticky;
+      top: 0;
+      z-index: 100;
+    }
+    #top-bar .bar-inner {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: center;
+      gap: 8px;
+    }
+    #top-bar .promo-text { color: var(--accent); }
+    #countdown {
+      display: inline-flex;
+      gap: 4px;
+      font-variant-numeric: tabular-nums;
+    }
+    .cd-block {
+      background: rgba(255,255,255,0.12);
+      border-radius: 6px;
+      padding: 2px 7px;
+      font-size: 0.8rem;
+    }
+
+    /* ===== 2. HERO ===== */
+    #hero {
+      background: linear-gradient(145deg, var(--navy) 0%, var(--navy2) 60%, var(--navy3) 100%);
+      color: var(--white);
+      padding: 72px 0 56px;
+      position: relative;
+      overflow: hidden;
+    }
+    #hero::before {
+      content: '';
+      position: absolute;
+      top: -60px; right: -80px;
+      width: 400px; height: 400px;
+      background: radial-gradient(circle, rgba(245,166,35,0.12) 0%, transparent 70%);
+      pointer-events: none;
+    }
+
+    .hero-badge {
+      display: inline-flex;
+      flex-wrap: wrap;
+      gap: 8px;
+      margin-bottom: 20px;
+    }
+    .hero-badge span {
+      background: rgba(245,166,35,0.15);
+      border: 1px solid rgba(245,166,35,0.35);
+      color: var(--accent);
+      font-size: 0.75rem;
+      font-weight: 700;
+      padding: 4px 12px;
+      border-radius: 100px;
+    }
+
+    #hero h1 { color: var(--white); margin-bottom: 16px; }
+    #hero h1 em { font-style: normal; color: var(--accent); }
+
+    .hero-sub {
+      font-size: clamp(1rem, 2.5vw, 1.15rem);
+      color: rgba(255,255,255,0.78);
+      margin-bottom: 32px;
+      max-width: 560px;
+    }
+
+    .hero-cta-group {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 12px;
+      margin-bottom: 48px;
+    }
+    @media (max-width: 480px) {
+      .hero-cta-group { flex-direction: column; }
+      .hero-cta-group .btn { width: 100%; }
+    }
+
+    /* ===== DASHBOARD MOCKUP ===== */
+    .mockup-wrapper {
+      background: rgba(255,255,255,0.05);
+      border: 1px solid rgba(255,255,255,0.1);
+      border-radius: var(--radius-lg);
+      padding: 20px;
+      max-width: 760px;
+      margin: 0 auto;
+    }
+    .mockup-label {
+      font-size: 0.7rem;
+      color: rgba(255,255,255,0.4);
+      text-align: center;
+      margin-bottom: 14px;
+      letter-spacing: 0.05em;
+    }
+    .mockup-topbar {
+      display: flex;
+      align-items: center;
+      gap: 8px;
+      margin-bottom: 16px;
+      padding-bottom: 12px;
+      border-bottom: 1px solid rgba(255,255,255,0.08);
+    }
+    .mockup-dots { display: flex; gap: 5px; }
+    .mockup-dots span {
+      width: 10px; height: 10px;
+      border-radius: 50%;
+    }
+    .mockup-dots span:nth-child(1) { background: #FF5F57; }
+    .mockup-dots span:nth-child(2) { background: #FFBD2E; }
+    .mockup-dots span:nth-child(3) { background: #28C840; }
+    .mockup-title-bar {
+      flex: 1;
+      background: rgba(255,255,255,0.08);
+      border-radius: 6px;
+      height: 22px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 0.7rem;
+      color: rgba(255,255,255,0.5);
+    }
+
+    .mockup-heading {
+      font-size: 0.75rem;
+      font-weight: 700;
+      color: var(--accent);
+      text-transform: uppercase;
+      letter-spacing: 0.08em;
+      margin-bottom: 10px;
+    }
+
+    .mockup-cards {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 10px;
+      margin-bottom: 16px;
+    }
+    @media (max-width: 480px) { .mockup-cards { grid-template-columns: repeat(2, 1fr); } }
+
+    .mockup-card {
+      background: rgba(255,255,255,0.07);
+      border: 1px solid rgba(255,255,255,0.1);
+      border-radius: 10px;
+      padding: 12px;
+    }
+    .mockup-card-label { font-size: 0.65rem; color: rgba(255,255,255,0.5); margin-bottom: 4px; }
+    .mockup-card-truk { font-size: 0.72rem; font-weight: 700; color: rgba(255,255,255,0.8); margin-bottom: 6px; }
+    .mockup-card-profit {
+      font-size: 1rem;
+      font-weight: 800;
+      color: var(--green);
+    }
+    .mockup-card-profit.neg { color: #ff7675; }
+    .mockup-card-margin {
+      font-size: 0.65rem;
+      color: rgba(255,255,255,0.4);
+      margin-top: 2px;
+    }
+
+    .mockup-table { width: 100%; border-collapse: collapse; font-size: 0.72rem; }
+    .mockup-table th {
+      background: rgba(255,255,255,0.06);
+      color: rgba(255,255,255,0.5);
+      font-weight: 600;
+      padding: 7px 10px;
+      text-align: left;
+      font-size: 0.65rem;
+      text-transform: uppercase;
+      letter-spacing: 0.05em;
+    }
+    .mockup-table td {
+      padding: 7px 10px;
+      border-bottom: 1px solid rgba(255,255,255,0.05);
+      color: rgba(255,255,255,0.75);
+    }
+    .mockup-table tr:last-child td { border-bottom: none; }
+    .mockup-table .pos { color: var(--green); font-weight: 700; }
+    .mockup-table .neg { color: #ff7675; font-weight: 700; }
+    .mockup-table .neutral { color: rgba(255,255,255,0.5); }
+
+    /* ===== 3. PROBLEM ===== */
+    .problem-grid {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 16px;
+    }
+    @media (min-width: 600px) { .problem-grid { grid-template-columns: repeat(2, 1fr); } }
+
+    .problem-item {
+      display: flex;
+      gap: 14px;
+      align-items: flex-start;
+      background: var(--white);
+      border: 1px solid var(--gray100);
+      border-radius: var(--radius);
+      padding: 20px;
+      box-shadow: 0 2px 10px rgba(0,0,0,0.05);
+    }
+    .problem-icon {
+      flex-shrink: 0;
+      width: 42px; height: 42px;
+      background: rgba(231,76,60,0.1);
+      border-radius: 10px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 1.3rem;
+    }
+    .problem-item h4 { font-size: 0.95rem; margin-bottom: 4px; color: var(--navy); }
+    .problem-item p  { font-size: 0.875rem; color: var(--gray500); }
+
+    /* ===== 4. PERBANDINGAN ===== */
+    .compare-table-wrap { overflow-x: auto; }
+    .compare-table {
+      width: 100%;
+      border-collapse: collapse;
+      font-size: 0.9rem;
+    }
+    .compare-table th {
+      padding: 14px 16px;
+      text-align: center;
+      font-size: 1rem;
+    }
+    .compare-table th:first-child { text-align: left; }
+    .compare-table th.th-excel { background: var(--gray100); border-radius: 12px 12px 0 0; color: var(--gray700); }
+    .compare-table th.th-fina  { background: var(--accent);  border-radius: 12px 12px 0 0; color: var(--navy); }
+    .compare-table td { padding: 12px 16px; border-bottom: 1px solid var(--gray100); vertical-align: middle; }
+    .compare-table td:not(:first-child) { text-align: center; }
+    .compare-table tr:last-child td { border-bottom: none; }
+    .compare-table tr:hover { background: var(--gray50); }
+    .check { color: var(--green); font-size: 1.1rem; font-weight: 700; }
+    .cross { color: var(--red); font-size: 1.1rem; }
+
+    .pricing-compare {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 16px;
+      margin-top: 32px;
+    }
+    @media (max-width: 500px) { .pricing-compare { grid-template-columns: 1fr; } }
+
+    .pricing-box {
+      border-radius: var(--radius);
+      padding: 24px;
+      text-align: center;
+    }
+    .pricing-box h4 { font-size: 0.875rem; margin-bottom: 8px; }
+    .pricing-box .price-num { font-size: 1.5rem; font-weight: 800; }
+    .pricing-box p { font-size: 0.8rem; margin-top: 6px; color: var(--gray500); }
+    .pricing-box--other { background: var(--gray100); border: 1px solid var(--gray300); }
+    .pricing-box--other .price-num { color: var(--gray500); }
+    .pricing-box--fina  { background: var(--navy); border: 2px solid var(--accent); }
+    .pricing-box--fina h4 { color: rgba(255,255,255,0.7); }
+    .pricing-box--fina .price-num { color: var(--accent); }
+    .pricing-box--fina p { color: rgba(255,255,255,0.5); }
+
+    /* ===== 5. CARA KERJA ===== */
+    .steps-grid {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 24px;
+      position: relative;
+    }
+    @media (min-width: 700px) { .steps-grid { grid-template-columns: repeat(3, 1fr); } }
+
+    .step-card {
+      background: var(--white);
+      border-radius: var(--radius-lg);
+      padding: 28px 24px;
+      text-align: center;
+      box-shadow: var(--shadow);
+      border-top: 4px solid var(--accent);
+    }
+    .step-num {
+      width: 48px; height: 48px;
+      background: var(--navy);
+      color: var(--accent);
+      border-radius: 50%;
+      font-size: 1.3rem;
+      font-weight: 800;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      margin: 0 auto 16px;
+    }
+    .step-card h3 { margin-bottom: 8px; }
+    .step-card p  { font-size: 0.875rem; color: var(--gray500); }
+
+    /* ===== 6. FITUR GRID ===== */
+    .features-grid {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 16px;
+    }
+    @media (min-width: 700px) { .features-grid { grid-template-columns: repeat(3, 1fr); } }
+
+    .feature-card {
+      background: var(--white);
+      border-radius: var(--radius);
+      padding: 20px;
+      border: 1px solid var(--gray100);
+      box-shadow: 0 2px 12px rgba(0,0,0,0.05);
+      transition: transform var(--transition), box-shadow var(--transition);
+    }
+    .feature-card:hover { transform: translateY(-4px); box-shadow: var(--shadow); }
+    .feature-icon {
+      width: 44px; height: 44px;
+      background: rgba(245,166,35,0.12);
+      border-radius: 10px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      margin-bottom: 12px;
+    }
+    .feature-icon svg { width: 22px; height: 22px; }
+    .feature-card h4 { font-size: 0.9rem; margin-bottom: 4px; }
+    .feature-card p  { font-size: 0.8rem; color: var(--gray500); }
+
+    /* ===== 7. DEMO VIDEO ===== */
+    .video-wrapper {
+      position: relative;
+      aspect-ratio: 16/9;
+      background: var(--navy2);
+      border-radius: var(--radius-lg);
+      overflow: hidden;
+      cursor: pointer;
+      box-shadow: var(--shadow-lg);
+      border: 1px solid rgba(255,255,255,0.08);
+    }
+    .video-placeholder {
+      position: absolute;
+      inset: 0;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      gap: 14px;
+    }
+    .play-btn {
+      width: 72px; height: 72px;
+      background: var(--accent);
+      border-radius: 50%;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      transition: transform var(--transition), box-shadow var(--transition);
+      box-shadow: 0 4px 24px rgba(245,166,35,0.5);
+    }
+    .play-btn:hover { transform: scale(1.1); box-shadow: 0 6px 32px rgba(245,166,35,0.65); }
+    .play-btn svg { margin-left: 4px; }
+    .video-placeholder p { color: rgba(255,255,255,0.5); font-size: 0.875rem; }
+    .video-placeholder .video-tag {
+      position: absolute;
+      top: 16px;
+      left: 16px;
+      background: rgba(0,0,0,0.6);
+      color: rgba(255,255,255,0.6);
+      font-size: 0.65rem;
+      padding: 3px 8px;
+      border-radius: 4px;
+    }
+
+    /* ===== 8. PEMBUAT ===== */
+    .maker-card {
+      background: var(--white);
+      border-radius: var(--radius-lg);
+      padding: 36px;
+      display: flex;
+      gap: 32px;
+      align-items: flex-start;
+      box-shadow: var(--shadow);
+      border: 1px solid var(--gray100);
+    }
+    @media (max-width: 600px) { .maker-card { flex-direction: column; gap: 20px; } }
+
+    .maker-photo {
+      flex-shrink: 0;
+      width: 110px; height: 110px;
+      border-radius: 50%;
+      background: var(--gray100);
+      border: 3px solid var(--accent);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      overflow: hidden;
+    }
+    .maker-photo-placeholder {
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      gap: 4px;
+      color: var(--gray500);
+      font-size: 0.6rem;
+      text-align: center;
+      padding: 8px;
+    }
+    .maker-info h3 { margin-bottom: 6px; }
+    .maker-info .maker-title {
+      color: var(--accent);
+      font-size: 0.85rem;
+      font-weight: 600;
+      margin-bottom: 12px;
+    }
+    .maker-info p { font-size: 0.9rem; margin-bottom: 10px; }
+    .maker-badges { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 12px; }
+    .maker-badge {
+      display: flex;
+      align-items: center;
+      gap: 6px;
+      background: var(--gray50);
+      border: 1px solid var(--gray100);
+      border-radius: 100px;
+      padding: 5px 12px;
+      font-size: 0.78rem;
+      font-weight: 600;
+      color: var(--navy);
+    }
+
+    /* ===== 9. VALUE STACK ===== */
+    .value-list { list-style: none; }
+    .value-list li {
+      display: flex;
+      justify-content: space-between;
+      align-items: flex-start;
+      gap: 16px;
+      padding: 16px 0;
+      border-bottom: 1px solid rgba(255,255,255,0.1);
+    }
+    .value-list li:last-child { border-bottom: none; }
+    .value-item-name { flex: 1; font-size: 0.95rem; }
+    .value-item-name small { display: block; color: rgba(255,255,255,0.5); font-size: 0.78rem; margin-top: 2px; }
+    .value-item-price {
+      font-size: 0.9rem;
+      color: rgba(255,255,255,0.5);
+      text-decoration: line-through;
+      white-space: nowrap;
+    }
+    .value-bonus .value-item-name { color: var(--accent); }
+    .value-bonus .value-item-price { color: rgba(245,166,35,0.5); }
+
+    .value-total-box {
+      background: rgba(255,255,255,0.05);
+      border: 1px solid rgba(255,255,255,0.12);
+      border-radius: var(--radius-lg);
+      padding: 28px;
+      margin-top: 24px;
+      text-align: center;
+    }
+    .value-total-orig {
+      font-size: 1.2rem;
+      color: rgba(255,255,255,0.4);
+      text-decoration: line-through;
+      margin-bottom: 6px;
+    }
+    .value-today-label {
+      font-size: 0.85rem;
+      color: rgba(255,255,255,0.6);
+      margin-bottom: 8px;
+    }
+    .value-today-price {
+      font-size: clamp(2.5rem, 7vw, 4rem);
+      font-weight: 800;
+      color: var(--accent);
+      line-height: 1;
+    }
+    .value-note {
+      font-size: 0.8rem;
+      color: rgba(255,255,255,0.45);
+      margin-top: 10px;
+      font-style: italic;
+    }
+
+    /* ===== 10. SCARCITY ===== */
+    .scarcity-box {
+      background: var(--white);
+      border-radius: var(--radius-lg);
+      padding: 28px;
+      text-align: center;
+      box-shadow: var(--shadow);
+      border: 2px solid var(--accent);
+    }
+    .scarcity-box h3 { margin-bottom: 6px; }
+    .scarcity-box p  { font-size: 0.875rem; color: var(--gray500); margin-bottom: 20px; }
+
+    .progress-bar-wrap { background: var(--gray100); border-radius: 100px; height: 14px; overflow: hidden; margin-bottom: 10px; }
+    .progress-bar-fill {
+      height: 100%;
+      background: linear-gradient(90deg, var(--accent2), var(--accent));
+      border-radius: 100px;
+      transition: width 1s ease;
+    }
+    .progress-labels {
+      display: flex;
+      justify-content: space-between;
+      font-size: 0.8rem;
+      color: var(--gray500);
+    }
+    .progress-labels strong { color: var(--navy); }
+
+    /* ===== 11. GARANSI ===== */
+    .guarantee-card {
+      background: linear-gradient(135deg, var(--navy) 0%, var(--navy2) 100%);
+      border-radius: var(--radius-lg);
+      padding: 36px;
+      display: flex;
+      gap: 24px;
+      align-items: flex-start;
+      box-shadow: var(--shadow-lg);
+    }
+    @media (max-width: 600px) { .guarantee-card { flex-direction: column; } }
+
+    .guarantee-shield {
+      flex-shrink: 0;
+      width: 80px; height: 80px;
+      background: rgba(245,166,35,0.15);
+      border-radius: 50%;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+    }
+    .guarantee-shield svg { width: 40px; height: 40px; }
+    .guarantee-info h3 { color: var(--white); margin-bottom: 8px; }
+    .guarantee-info p  { color: rgba(255,255,255,0.75); font-size: 0.9rem; margin-bottom: 8px; }
+    .guarantee-info small { color: rgba(255,255,255,0.45); font-size: 0.78rem; display: block; margin-top: 8px; }
+
+    /* ===== 12. TESTIMONI ===== */
+    .testimonials-grid {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 20px;
+    }
+    @media (min-width: 600px) { .testimonials-grid { grid-template-columns: repeat(2, 1fr); } }
+
+    .testimonial-card {
+      background: var(--white);
+      border-radius: var(--radius-lg);
+      padding: 24px;
+      border: 2px dashed var(--gray300);
+      position: relative;
+    }
+    .testimonial-placeholder-tag {
+      position: absolute;
+      top: -1px; right: 16px;
+      background: var(--accent);
+      color: var(--navy);
+      font-size: 0.6rem;
+      font-weight: 800;
+      padding: 2px 8px;
+      border-radius: 0 0 6px 6px;
+      text-transform: uppercase;
+      letter-spacing: 0.05em;
+    }
+    .testimonial-header {
+      display: flex;
+      gap: 12px;
+      align-items: center;
+      margin-bottom: 14px;
+    }
+    .testimonial-avatar {
+      width: 48px; height: 48px;
+      border-radius: 50%;
+      background: var(--gray100);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 0.6rem;
+      color: var(--gray500);
+      text-align: center;
+      flex-shrink: 0;
+    }
+    .testimonial-name { font-weight: 700; font-size: 0.9rem; color: var(--navy); }
+    .testimonial-meta { font-size: 0.75rem; color: var(--gray500); }
+    .testimonial-quote {
+      font-size: 0.875rem;
+      color: var(--gray700);
+      font-style: italic;
+    }
+    .testimonial-quote em.placeholder-em { color: var(--gray300); font-style: normal; }
+
+    /* ===== 13. FAQ ===== */
+    .faq-list { display: flex; flex-direction: column; gap: 10px; }
+    .faq-item {
+      border: 1px solid var(--gray100);
+      border-radius: var(--radius);
+      overflow: hidden;
+      background: var(--white);
+      box-shadow: 0 2px 8px rgba(0,0,0,0.04);
+    }
+    .faq-question {
+      width: 100%;
+      background: none;
+      border: none;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 12px;
+      padding: 18px 20px;
+      font-family: var(--font);
+      font-size: 0.95rem;
+      font-weight: 600;
+      color: var(--navy);
+      cursor: pointer;
+      text-align: left;
+    }
+    .faq-question:hover { background: var(--gray50); }
+    .faq-icon {
+      flex-shrink: 0;
+      width: 24px; height: 24px;
+      background: var(--gray100);
+      border-radius: 50%;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      transition: transform var(--transition), background var(--transition);
+      font-size: 1rem;
+      line-height: 1;
+    }
+    .faq-item.open .faq-icon { transform: rotate(45deg); background: var(--accent); color: var(--navy); }
+    .faq-answer {
+      max-height: 0;
+      overflow: hidden;
+      transition: max-height 0.35s ease, padding 0.25s ease;
+      padding: 0 20px;
+    }
+    .faq-answer-inner { padding-bottom: 18px; font-size: 0.9rem; color: var(--gray500); line-height: 1.65; }
+    .faq-item.open .faq-answer { max-height: 400px; padding-top: 0; }
+
+    /* ===== 14. CTA PENUTUP ===== */
+    #cta-final {
+      background: linear-gradient(145deg, var(--navy) 0%, #0a1520 100%);
+      padding: 80px 0;
+      text-align: center;
+      position: relative;
+      overflow: hidden;
+    }
+    #cta-final::after {
+      content: '';
+      position: absolute;
+      bottom: -80px; left: 50%;
+      transform: translateX(-50%);
+      width: 500px; height: 300px;
+      background: radial-gradient(circle, rgba(245,166,35,0.12) 0%, transparent 65%);
+      pointer-events: none;
+    }
+    #cta-final h2 { color: var(--white); margin-bottom: 12px; }
+    #cta-final p  { color: rgba(255,255,255,0.65); margin-bottom: 32px; max-width: 500px; margin-left: auto; margin-right: auto; }
+    .cta-final-buttons {
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      gap: 14px;
+    }
+    .cta-scarcity-note {
+      font-size: 0.8rem;
+      color: rgba(255,255,255,0.4);
+      margin-top: 8px;
+    }
+
+    /* ===== STICKY CTA BAR (mobile) ===== */
+    #sticky-cta {
+      position: fixed;
+      bottom: 0;
+      left: 0;
+      right: 0;
+      z-index: 90;
+      background: var(--navy);
+      border-top: 1px solid rgba(255,255,255,0.1);
+      padding: 10px 16px 12px;
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      transform: translateY(100%);
+      transition: transform 0.35s ease;
+      box-shadow: 0 -4px 24px rgba(0,0,0,0.3);
+    }
+    #sticky-cta.visible { transform: translateY(0); }
+    .sticky-price {
+      display: flex;
+      flex-direction: column;
+      flex-shrink: 0;
+    }
+    .sticky-price-label { font-size: 0.65rem; color: rgba(255,255,255,0.5); line-height: 1; }
+    .sticky-price-amount { font-size: 1.1rem; font-weight: 800; color: var(--accent); line-height: 1.2; }
+    #sticky-cta .btn { flex: 1; font-size: 0.9rem; min-height: 48px; }
+    @media (max-width: 767px) { body { padding-bottom: 76px; } }
+    @media (min-width: 768px) { #sticky-cta { display: none; } }
+
+    /* ===== FOOTER ===== */
+    footer {
+      background: var(--navy);
+      color: rgba(255,255,255,0.5);
+      padding: 32px 0;
+      text-align: center;
+      font-size: 0.8rem;
+    }
+    footer .footer-brand {
+      font-size: 1.1rem;
+      font-weight: 800;
+      color: var(--white);
+      margin-bottom: 6px;
+    }
+    footer .footer-wa a {
+      color: var(--accent);
+      text-decoration: none;
+    }
+    footer .footer-wa a:hover { text-decoration: underline; }
+    footer p { margin-top: 10px; max-width: 500px; margin-left: auto; margin-right: auto; line-height: 1.5; }
+
+    /* ===== DIVIDER ===== */
+    .divider-arrow {
+      text-align: center;
+      font-size: 1.5rem;
+      color: var(--gray300);
+      margin: 8px 0;
+    }
+
+    /* ===== UTILITY ===== */
+    .mb-8  { margin-bottom: 8px;  }
+    .mb-12 { margin-bottom: 12px; }
+    .mb-16 { margin-bottom: 16px; }
+    .mb-24 { margin-bottom: 24px; }
+    .mb-32 { margin-bottom: 32px; }
+    .mt-24 { margin-top: 24px; }
+    .mt-32 { margin-top: 32px; }
+  </style>
+</head>
+<body>
+
+<!-- ============================================================
+     1. TOP BAR — PROMO + COUNTDOWN
+     ============================================================ -->
+<div id="top-bar" role="banner" aria-label="Info promo">
+  <div class="bar-inner">
+    <span>🔥</span>
+    <span class="promo-text">Promo launching: harga <strong>Rp145.000</strong> untuk 30 pembeli pertama</span>
+    <span>—</span>
+    <span>Berakhir dalam&nbsp;<span id="countdown" aria-live="polite" aria-label="Hitung mundur promo">
+      <span class="cd-block" id="cd-h">00</span>j&nbsp;
+      <span class="cd-block" id="cd-m">00</span>m&nbsp;
+      <span class="cd-block" id="cd-s">00</span>d
+    </span></span>
+  </div>
+</div>
+
+<!-- ============================================================
+     2. HERO
+     ============================================================ -->
+<section id="hero" aria-labelledby="hero-heading">
+  <div class="container">
+    <div class="hero-badge" aria-label="Keunggulan produk">
+      <span>Sekali bayar</span>
+      <span>Tanpa langganan</span>
+      <span>Support grup gratis</span>
+    </div>
+
+    <h1 id="hero-heading">
+      Tahu Untung Tiap Truk<br />dan Tiap Ritase,<br />
+      <em>Tanpa Lembur Rekap Excel</em>
+    </h1>
+
+    <p class="hero-sub">
+      Sistem keuangan trucking siap pakai — database dan template sudah di-setup khusus untuk truk &amp; ritase. Install, input, laporan keluar otomatis. Sekali bayar, seumur hidup.
+    </p>
+
+    <div class="hero-cta-group">
+      <a href="https://lynk.id/rapiin/qgwpvlrd8ze3/checkout" id="hero-btn-checkout" class="btn btn-primary btn-lg" aria-label="Beli Fina Trucking harga promo Rp145.000">
+        <!-- truck icon -->
+        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="1" y="3" width="15" height="13" rx="2"/><polygon points="16 8 20 8 23 11 23 16 16 16 16 8"/><circle cx="5.5" cy="18.5" r="2.5"/><circle cx="18.5" cy="18.5" r="2.5"/></svg>
+        Amankan Harga Rp145.000 Sekarang
+      </a>
+      <a href="#" id="hero-btn-wa" class="btn btn-wa" data-wa target="_blank" rel="noopener" aria-label="Tanya dulu via WhatsApp">
+        <!-- wa icon -->
+        <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg>
+        Tanya Dulu via WA
+      </a>
+    </div>
+
+    <!-- Dashboard Mockup -->
+    <div class="mockup-wrapper fade-in" aria-label="Contoh tampilan laporan laba per truk">
+      <div class="mockup-label">▼ Contoh tampilan — data ilustrasi, bukan data nyata</div>
+      <div class="mockup-topbar" aria-hidden="true">
+        <div class="mockup-dots">
+          <span></span><span></span><span></span>
+        </div>
+        <div class="mockup-title-bar">Fina Trucking — Laporan Laba Per Truk &amp; Ritase</div>
+      </div>
+
+      <div class="mockup-heading">📊 Laba Per Truk — Bulan Oktober 2026</div>
+      <div class="mockup-cards" aria-label="Kartu laba per truk">
+        <div class="mockup-card">
+          <div class="mockup-card-label">Departemen</div>
+          <div class="mockup-card-truk">🚛 B 1234 AB</div>
+          <div class="mockup-card-profit">Rp 4.250.000</div>
+          <div class="mockup-card-margin">Margin 28%</div>
+        </div>
+        <div class="mockup-card">
+          <div class="mockup-card-label">Departemen</div>
+          <div class="mockup-card-truk">🚛 B 5678 CD</div>
+          <div class="mockup-card-profit">Rp 2.100.000</div>
+          <div class="mockup-card-margin">Margin 17%</div>
+        </div>
+        <div class="mockup-card">
+          <div class="mockup-card-label">Departemen</div>
+          <div class="mockup-card-truk">🚛 B 9012 EF</div>
+          <div class="mockup-card-profit neg">-Rp 850.000</div>
+          <div class="mockup-card-margin" style="color:#ff7675">Rugi bulan ini ⚠</div>
+        </div>
+      </div>
+
+      <div class="mockup-heading" style="margin-top:16px">📋 Laba Per Ritase — Oktober 2026</div>
+      <div style="overflow-x:auto">
+        <table class="mockup-table" aria-label="Tabel laba per ritase">
+          <thead>
+            <tr>
+              <th>No. Trip</th>
+              <th>Truk</th>
+              <th>Rute</th>
+              <th>Pendapatan</th>
+              <th>Biaya Ops</th>
+              <th>Laba</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr><td>TRP-001</td><td>B 1234 AB</td><td>Jkt→Sby</td><td class="neutral">Rp 7.500.000</td><td class="neutral">Rp 3.250.000</td><td class="pos">Rp 4.250.000</td></tr>
+            <tr><td>TRP-002</td><td>B 5678 CD</td><td>Jkt→Bdg</td><td class="neutral">Rp 4.000.000</td><td class="neutral">Rp 1.900.000</td><td class="pos">Rp 2.100.000</td></tr>
+            <tr><td>TRP-003</td><td>B 9012 EF</td><td>Sby→Mdn</td><td class="neutral">Rp 9.200.000</td><td class="neutral">Rp 10.050.000</td><td class="neg">-Rp 850.000</td></tr>
+          </tbody>
+        </table>
+      </div>
+    </div><!-- /.mockup-wrapper -->
+
+  </div>
+</section>
+
+<!-- ============================================================
+     3. PROBLEM
+     ============================================================ -->
+<section id="problem" class="section section--gray fade-in" aria-labelledby="problem-heading">
+  <div class="container">
+    <div class="text-center mb-32">
+      <span class="section-label">Masalah yang Familiar</span>
+      <h2 id="problem-heading">Omzet Bagus, Tapi Bingung Uangnya ke Mana?</h2>
+      <p style="max-width:540px; margin:12px auto 0; color:var(--gray500)">Ini yang paling sering dirasakan pemilik trucking yang masih pakai Excel atau hanya andalkan ingatan.</p>
+    </div>
+    <div class="problem-grid">
+      <div class="problem-item">
+        <div class="problem-icon" aria-hidden="true">💸</div>
+        <div>
+          <h4>Omzet besar, uang tidak terasa</h4>
+          <p>Sudah banyak trip, tapi akhir bulan saldo tipis. Tidak tahu bocor di mana.</p>
+        </div>
+      </div>
+      <div class="problem-item">
+        <div class="problem-icon" aria-hidden="true">⛽</div>
+        <div>
+          <h4>BBM, tol, uang jalan tidak tercatat per truk</h4>
+          <p>Biaya operasional dicampur semua. Tidak bisa tahu truk mana yang boros.</p>
+        </div>
+      </div>
+      <div class="problem-item">
+        <div class="problem-icon" aria-hidden="true">❓</div>
+        <div>
+          <h4>Tidak tahu trip mana yang rugi</h4>
+          <p>Sudah ambil order, tapi belum tentu untung. Baru tahu rugi setelah selesai.</p>
+        </div>
+      </div>
+      <div class="problem-item">
+        <div class="problem-icon" aria-hidden="true">📋</div>
+        <div>
+          <h4>Piutang pelanggan tidak terkontrol</h4>
+          <p>Tagihan menumpuk, tidak ada yang mengingatkan. Uang sudah terpakai, tagihan belum bayar.</p>
+        </div>
+      </div>
+      <div class="problem-item">
+        <div class="problem-icon" aria-hidden="true">🌙</div>
+        <div>
+          <h4>Admin lembur rekap Excel tiap akhir bulan</h4>
+          <p>Waktu habis di rekap, bukan di operasional. Risiko salah hitung pun tinggi.</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============================================================
+     4. PERBANDINGAN
+     ============================================================ -->
+<section id="perbandingan" class="section fade-in" aria-labelledby="compare-heading">
+  <div class="container">
+    <div class="text-center mb-32">
+      <span class="section-label">Perbandingan</span>
+      <h2 id="compare-heading">Excel vs Fina Trucking</h2>
+    </div>
+
+    <div class="compare-table-wrap">
+      <table class="compare-table" aria-label="Perbandingan fitur Excel dan Fina Trucking">
+        <thead>
+          <tr>
+            <th style="width:50%"></th>
+            <th class="th-excel">📊 Excel / Manual</th>
+            <th class="th-fina">🚛 Fina Trucking</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td>Laporan laba per truk otomatis</td>
+            <td><span class="cross" aria-label="Tidak">✗</span></td>
+            <td><span class="check" aria-label="Ya">✓</span></td>
+          </tr>
+          <tr>
+            <td>Laporan laba per ritase/trip</td>
+            <td><span class="cross" aria-label="Tidak">✗</span></td>
+            <td><span class="check" aria-label="Ya">✓</span></td>
+          </tr>
+          <tr>
+            <td>Surat jalan &amp; manifest digital</td>
+            <td><span class="cross" aria-label="Tidak">✗</span></td>
+            <td><span class="check" aria-label="Ya">✓</span></td>
+          </tr>
+          <tr>
+            <td>Pantau piutang &amp; hutang real-time</td>
+            <td><span class="cross" aria-label="Tidak">✗</span></td>
+            <td><span class="check" aria-label="Ya">✓</span></td>
+          </tr>
+          <tr>
+            <td>Laporan keuangan siap bank/leasing</td>
+            <td>Butuh akuntan</td>
+            <td><span class="check" aria-label="Ya">✓</span></td>
+          </tr>
+          <tr>
+            <td>Setup untuk trucking dari awal</td>
+            <td><span class="cross" aria-label="Tidak">✗</span></td>
+            <td><span class="check" aria-label="Ya">✓</span></td>
+          </tr>
+          <tr>
+            <td>Risiko salah rumus</td>
+            <td>Tinggi</td>
+            <td><span class="check" aria-label="Sangat kecil">Sangat kecil ✓</span></td>
+          </tr>
+          <tr>
+            <td>Biaya lanjutan</td>
+            <td>Waktu admin terus-menerus</td>
+            <td>Nol — sekali bayar seumur hidup</td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+
+    <div class="pricing-compare">
+      <div class="pricing-box pricing-box--other">
+        <h4>Software akuntansi umum</h4>
+        <div class="price-num">Rp 200rb–500rb</div>
+        <p>per bulan. Butuh setup sendiri, tidak ter-setup untuk trucking. Bayar terus meski tidak dipakai.</p>
+      </div>
+      <div class="pricing-box pricing-box--fina">
+        <h4>Fina Trucking</h4>
+        <div class="price-num">Rp 145.000</div>
+        <p>Sekali bayar. Sudah ter-setup khusus trucking. Pakai seumur hidup tanpa biaya tambahan.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============================================================
+     5. CARA KERJA
+     ============================================================ -->
+<section id="cara-kerja" class="section section--dark fade-in" aria-labelledby="steps-heading">
+  <div class="container">
+    <div class="text-center mb-32">
+      <span class="section-label">Cara Kerja</span>
+      <h2 id="steps-heading">3 Langkah, Laporan Sudah Siap</h2>
+      <p style="max-width:500px;margin:10px auto 0;color:rgba(255,255,255,0.6)">Tidak perlu tahu akuntansi. Ikuti alurnya, laporan keluar sendiri.</p>
+    </div>
+    <div class="steps-grid">
+      <div class="step-card">
+        <div class="step-num">1</div>
+        <h3>Install &amp; Setup</h3>
+        <p>Ikuti video instalasi. Database trucking sudah disiapkan. Langsung bisa input di hari pertama.</p>
+      </div>
+      <div class="step-card">
+        <div class="step-num">2</div>
+        <h3>Input 1 Ritase</h3>
+        <p>Masukkan surat jalan, biaya BBM, tol, uang jalan, dan tagihan ke customer — semuanya di satu tempat.</p>
+      </div>
+      <div class="step-card">
+        <div class="step-num">3</div>
+        <h3>Laporan Keluar Otomatis</h3>
+        <p>Laba per truk, laba per ritase, laporan arus kas, neraca — semua dihitung otomatis, siap dilihat kapan saja.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============================================================
+     6. FITUR
+     ============================================================ -->
+<section id="fitur" class="section fade-in" aria-labelledby="features-heading">
+  <div class="container">
+    <div class="text-center mb-32">
+      <span class="section-label">Fitur Lengkap</span>
+      <h2 id="features-heading">Semua yang Dibutuhkan Perusahaan Trucking</h2>
+    </div>
+    <div class="features-grid">
+
+      <div class="feature-card">
+        <div class="feature-icon" aria-hidden="true">
+          <svg viewBox="0 0 24 24" fill="none" stroke="var(--accent)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M9 19v-6a2 2 0 00-2-2H5a2 2 0 00-2 2v6a2 2 0 002 2h2a2 2 0 002-2zm0 0V9a2 2 0 012-2h2a2 2 0 012 2v10m-6 0a2 2 0 002 2h2a2 2 0 002-2m0 0V5a2 2 0 012-2h2a2 2 0 012 2v14a2 2 0 01-2 2h-2a2 2 0 01-2-2z"/></svg>
+        </div>
+        <h4>Laba Rugi Per Truk &amp; Ritase</h4>
+        <p>Lihat mana yang untung, mana yang rugi, per kendaraan dan per trip.</p>
+      </div>
+
+      <div class="feature-card">
+        <div class="feature-icon" aria-hidden="true">
+          <svg viewBox="0 0 24 24" fill="none" stroke="var(--accent)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="3" width="20" height="14" rx="2"/><line x1="8" y1="21" x2="16" y2="21"/><line x1="12" y1="17" x2="12" y2="21"/></svg>
+        </div>
+        <h4>Kas &amp; Bank</h4>
+        <p>Pantau saldo kas dan rekening bank kapan saja tanpa rekap manual.</p>
+      </div>
+
+      <div class="feature-card">
+        <div class="feature-icon" aria-hidden="true">
+          <svg viewBox="0 0 24 24" fill="none" stroke="var(--accent)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M14 2H6a2 2 0 00-2 2v16a2 2 0 002 2h12a2 2 0 002-2V8z"/><polyline points="14 2 14 8 20 8"/><line x1="16" y1="13" x2="8" y2="13"/><line x1="16" y1="17" x2="8" y2="17"/><polyline points="10 9 9 9 8 9"/></svg>
+        </div>
+        <h4>Surat Jalan &amp; Manifest</h4>
+        <p>Buat dan cetak surat jalan dan manifest langsung dari sistem.</p>
+      </div>
+
+      <div class="feature-card">
+        <div class="feature-icon" aria-hidden="true">
+          <svg viewBox="0 0 24 24" fill="none" stroke="var(--accent)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg>
+        </div>
+        <h4>Piutang &amp; Hutang</h4>
+        <p>Pantau tagihan ke customer dan kewajiban ke vendor agar tidak ada yang terlewat.</p>
+      </div>
+
+      <div class="feature-card">
+        <div class="feature-icon" aria-hidden="true">
+          <svg viewBox="0 0 24 24" fill="none" stroke="var(--accent)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="12" y1="1" x2="12" y2="23"/><path d="M17 5H9.5a3.5 3.5 0 000 7h5a3.5 3.5 0 010 7H6"/></svg>
+        </div>
+        <h4>Penjualan &amp; Pembelian</h4>
+        <p>Catat penjualan jasa pengiriman dan pembelian operasional dengan lengkap.</p>
+      </div>
+
+      <div class="feature-card">
+        <div class="feature-icon" aria-hidden="true">
+          <svg viewBox="0 0 24 24" fill="none" stroke="var(--accent)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="22 12 18 12 15 21 9 3 6 12 2 12"/></svg>
+        </div>
+        <h4>Laporan Keuangan Lengkap</h4>
+        <p>Laba rugi, neraca, arus kas — siap untuk bank dan leasing tanpa butuh akuntan.</p>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- ============================================================
+     7. DEMO VIDEO
+     ============================================================ -->
+<section id="demo" class="section section--gray fade-in" aria-labelledby="demo-heading">
+  <div class="container">
+    <div class="text-center mb-24">
+      <span class="section-label">Demo</span>
+      <h2 id="demo-heading">Lihat Langsung Cara Kerjanya</h2>
+      <p style="color:var(--gray500);margin-top:8px">Dari input surat jalan sampai laporan laba per truk keluar — ditunjukkan step by step.</p>
+    </div>
+
+    <!-- Video embed YouTube langsung — klik thumbnail untuk putar dengan autoplay -->
+    <div class="video-wrapper" id="video-container">
+      <!-- Thumbnail overlay — hilang saat diklik, iframe mulai autoplay -->
+      <div class="video-placeholder" id="video-overlay" role="button" tabindex="0"
+           aria-label="Putar video demo Fina Trucking" onclick="playDemo()" onkeydown="if(event.key==='Enter'||event.key===' '){event.preventDefault();playDemo()}">
+        <!-- Thumbnail dari YouTube -->
+        <img src="https://img.youtube.com/vi/4pNcVZaWI-8/maxresdefault.jpg"
+             alt="Thumbnail video demo Fina Trucking"
+             onerror="this.src='https://img.youtube.com/vi/4pNcVZaWI-8/hqdefault.jpg'"
+             style="position:absolute;inset:0;width:100%;height:100%;object-fit:cover;border-radius:inherit;" />
+        <!-- Overlay gelap supaya tombol play terlihat -->
+        <div style="position:absolute;inset:0;background:rgba(0,0,0,0.35);border-radius:inherit;"></div>
+        <div class="play-btn" aria-hidden="true" style="position:relative;z-index:1">
+          <svg width="28" height="28" viewBox="0 0 24 24" fill="var(--navy)" aria-hidden="true"><polygon points="5 3 19 12 5 21 5 3"/></svg>
+        </div>
+        <p style="position:relative;z-index:1">Lihat 1 ritase dari surat jalan sampai laporan laba per truk</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============================================================
+     8. PEMBUAT
+     ============================================================ -->
+<section id="pembuat" class="section fade-in" aria-labelledby="maker-heading">
+  <div class="container">
+    <div class="text-center mb-32">
+      <span class="section-label">Siapa yang Buat?</span>
+      <h2 id="maker-heading">Dibuat oleh Praktisi, Bukan Teori</h2>
+    </div>
+    <div class="maker-card">
+      <div class="maker-photo" aria-label="Foto praktisi pembuat Fina Trucking">
+        <img src="https://drive.google.com/uc?export=view&id=1_C_OJ-9vUjI-7wSCobDCG8UqmNOkS6nc"
+             alt="Praktisi pembuat Fina Trucking — 10+ tahun implementasi software akuntansi"
+             style="width:100%;height:100%;object-fit:cover;border-radius:50%;"
+             onerror="this.onerror=null;this.src='https://lh3.googleusercontent.com/d/1_C_OJ-9vUjI-7wSCobDCG8UqmNOkS6nc'" />
+      </div>
+      <div class="maker-info">
+        <h3>Praktisi Implementasi Software Akuntansi</h3>
+        <div class="maker-title">10+ Tahun Pengalaman • Berbagai Jenis Usaha</div>
+        <p>Fina Trucking dibuat dari pengalaman nyata membantu perusahaan trucking dan ekspedisi yang kesulitan memisahkan biaya dan pendapatan per truk dan per ritase.</p>
+        <p>Bukan teori dari buku teks. Semua fitur dan setup-nya dirancang sesuai alur transaksi riil di lapangan — surat jalan, uang jalan, BBM, tol, dan tagihan customer.</p>
+        <div class="maker-badges">
+          <span class="maker-badge">
+            <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="var(--accent)" stroke-width="2.5" aria-hidden="true"><polyline points="20 6 9 17 4 12"/></svg>
+            10+ tahun implementasi
+          </span>
+          <span class="maker-badge">
+            <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="var(--accent)" stroke-width="2.5" aria-hidden="true"><polyline points="20 6 9 17 4 12"/></svg>
+            Berbagai jenis usaha
+          </span>
+          <span class="maker-badge">
+            <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="var(--accent)" stroke-width="2.5" aria-hidden="true"><polyline points="20 6 9 17 4 12"/></svg>
+            Support grup aktif
+          </span>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============================================================
+     9. VALUE STACK
+     ============================================================ -->
+<section id="harga" class="section section--dark fade-in" aria-labelledby="value-heading">
+  <div class="container">
+    <div class="text-center mb-32">
+      <span class="section-label">Harga &amp; Nilai</span>
+      <h2 id="value-heading">Yang Kamu Dapat Hari Ini</h2>
+    </div>
+
+    <ul class="value-list" aria-label="Daftar nilai yang didapat">
+      <li>
+        <div class="value-item-name">
+          Fina Trucking + Database Trucking Siap Pakai
+          <small>Lifetime, sekali bayar, tidak ada biaya perpanjangan</small>
+        </div>
+        <div class="value-item-price" aria-label="Senilai Rp3.000.000">Rp3.000.000</div>
+      </li>
+      <li>
+        <div class="value-item-name">
+          Setup Chart of Accounts + Struktur Departemen (Truk) &amp; Project (Ritase)
+          <small>Sudah dikonfigurasi, tidak perlu setup dari nol</small>
+        </div>
+        <div class="value-item-price" aria-label="Senilai Rp1.500.000">Rp1.500.000</div>
+      </li>
+      <li>
+        <div class="value-item-name">
+          Template Surat Jalan + Manifest Siap Cetak
+          <small>Langsung pakai, format standar industri trucking</small>
+        </div>
+        <div class="value-item-price" aria-label="Senilai Rp300.000">Rp300.000</div>
+      </li>
+      <li>
+        <div class="value-item-name">
+          Video Instalasi &amp; Penggunaan Produk
+          <small>Sesuai alur transaksi usaha trucking nyata</small>
+        </div>
+        <div class="value-item-price" aria-label="Senilai Rp500.000">Rp500.000</div>
+      </li>
+      <li>
+        <div class="value-item-name">
+          Grup Support Tanya Jawab Dua Arah
+          <small>Gratis selamanya, bisa tanya langsung</small>
+        </div>
+        <div class="value-item-price" aria-label="Senilai Rp600.000">Rp600.000</div>
+      </li>
+      <li class="value-bonus">
+        <div class="value-item-name">
+          ⭐ BONUS: Panduan Laporan Keuangan Siap Bank &amp; Leasing
+          <small>Cocok untuk pengajuan kredit kendaraan atau modal kerja</small>
+        </div>
+        <div class="value-item-price" aria-label="Senilai Rp250.000">Rp250.000</div>
+      </li>
+    </ul>
+
+    <div class="value-total-box">
+      <div class="value-total-orig" aria-label="Total nilai Rp6.150.000 dicoret">Total nilai: <s>Rp6.150.000</s></div>
+      <div class="value-today-label">Harga hari ini (promo 30 pembeli pertama):</div>
+      <div class="value-today-price" aria-label="Hanya Rp145.000">Rp145.000</div>
+      <div class="value-note">Harga promo untuk 30 pembeli pertama, setelah itu naik bertahap.</div>
+      <a href="https://lynk.id/rapiin/qgwpvlrd8ze3/checkout" id="value-btn-checkout" class="btn btn-primary btn-lg" style="margin-top:24px;max-width:420px;width:100%" aria-label="Checkout sekarang harga Rp145.000">
+        Amankan Harga Rp145.000 Sekarang
+      </a>
+    </div>
+  </div>
+</section>
+
+<!-- ============================================================
+     10. SCARCITY
+     ============================================================ -->
+<section id="scarcity" class="section section--gray fade-in" aria-labelledby="scarcity-heading">
+  <div class="container" style="max-width:580px">
+    <div class="scarcity-box">
+      <span class="section-label">Slot Tersisa</span>
+      <h3 id="scarcity-heading">Slot Harga Promo Rp145.000</h3>
+      <p>Harga promo berlaku untuk 30 pembeli pertama saja. Setelah slot habis, harga naik bertahap.</p>
+      <div class="progress-bar-wrap" role="progressbar" aria-label="Slot terisi" aria-valuenow="7" aria-valuemin="0" aria-valuemax="30" id="progress-bar-aria">
+        <div class="progress-bar-fill" id="progress-fill" style="width:23.3%"></div>
+      </div>
+      <div class="progress-labels">
+        <span>Terisi: <strong id="slots-taken-display">7</strong> slot</span>
+        <span><strong id="slots-left-display">23</strong> slot tersisa</span>
+      </div>
+      <a href="https://lynk.id/rapiin/qgwpvlrd8ze3/checkout" id="scarcity-btn-checkout" class="btn btn-primary" style="margin-top:20px;width:100%;max-width:360px" aria-label="Ambil slot promo sekarang">
+        Ambil Slot Sebelum Habis
+      </a>
+    </div>
+  </div>
+</section>
+
+<!-- ============================================================
+     11. GARANSI
+     ============================================================ -->
+<section id="garansi" class="section fade-in" aria-labelledby="guarantee-heading">
+  <div class="container">
+    <div class="text-center mb-24">
+      <span class="section-label">Garansi</span>
+      <h2 id="guarantee-heading">Risiko Nol di Pihak Kamu</h2>
+    </div>
+    <div class="guarantee-card" role="region" aria-label="Kartu garansi 14 hari">
+      <div class="guarantee-shield" aria-hidden="true">
+        <svg viewBox="0 0 24 24" fill="none" stroke="var(--accent)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/><polyline points="9 12 11 14 15 10"/></svg>
+      </div>
+      <div class="guarantee-info">
+        <h3>Garansi 14 Hari Uang Kembali</h3>
+        <p>Jika setelah mengikuti video setup kamu tidak bisa mencatat 1 ritase penuh dari surat jalan sampai laporan laba per truk — uang kembali 100%.</p>
+        <p>Tidak ada pertanyaan panjang. Tidak ada birokrasi. Cukup kirim buktinya, kami proses.</p>
+        <small>* Syarat: kirim bukti screenshot atau rekaman layar yang menunjukkan kamu sudah mengikuti panduan setup dan menemui hambatan. Garansi berlaku 14 hari sejak tanggal pembelian.</small>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============================================================
+     12. TESTIMONI — akan diisi setelah ada testimoni asli
+     ============================================================ -->
+<!-- Bagian testimoni sengaja dikosongkan. Tambahkan kembali saat testimoni asli sudah tersedia. -->
+
+<!-- ============================================================
+     13. FAQ
+     ============================================================ -->
+<section id="faq" class="section fade-in" aria-labelledby="faq-heading">
+  <div class="container" style="max-width:720px">
+    <div class="text-center mb-32">
+      <span class="section-label">Pertanyaan Umum</span>
+      <h2 id="faq-heading">Ada yang Ingin Ditanyakan?</h2>
+    </div>
+
+    <div class="faq-list" role="list">
+
+      <div class="faq-item" role="listitem">
+        <button class="faq-question" aria-expanded="false" aria-controls="faq-a1">
+          Apakah bisa dipakai di HP?
+          <span class="faq-icon" aria-hidden="true">+</span>
+        </button>
+        <div class="faq-answer" id="faq-a1" role="region">
+          <div class="faq-answer-inner">
+            Fina Trucking adalah aplikasi berbasis Windows (Desktop/PC/laptop). Jadi proses input dan pengelolaan data dilakukan di komputer. Namun laporan keuangan bisa diekspor dan dikirim ke HP kamu sebagai file PDF — bisa dibuka dan dibagikan kapan saja dari WhatsApp.
+          </div>
+        </div>
+      </div>
+
+      <div class="faq-item" role="listitem">
+        <button class="faq-question" aria-expanded="false" aria-controls="faq-a2">
+          Apakah ada biaya bulanan atau biaya lain?
+          <span class="faq-icon" aria-hidden="true">+</span>
+        </button>
+        <div class="faq-answer" id="faq-a2" role="region">
+          <div class="faq-answer-inner">
+            Tidak ada. Fina Trucking adalah produk sekali bayar seumur hidup. Tidak ada biaya langganan, biaya perpanjangan, atau biaya tersembunyi lainnya. Bayar sekali, pakai selamanya.
+          </div>
+        </div>
+      </div>
+
+      <div class="faq-item" role="listitem">
+        <button class="faq-question" aria-expanded="false" aria-controls="faq-a3">
+          Admin saya tidak paham akuntansi. Bisa pakai?
+          <span class="faq-icon" aria-hidden="true">+</span>
+        </button>
+        <div class="faq-answer" id="faq-a3" role="region">
+          <div class="faq-answer-inner">
+            Bisa. Database dan setup sudah disiapkan khusus untuk trucking — admin tinggal ikuti alur input yang sudah ada. Ada video panduan step by step sesuai alur transaksi nyata, dan jika masih bingung, bisa tanya langsung di grup support. Tidak perlu latar belakang akuntansi.
+          </div>
+        </div>
+      </div>
+
+      <div class="faq-item" role="listitem">
+        <button class="faq-question" aria-expanded="false" aria-controls="faq-a4">
+          Apakah data saya aman?
+          <span class="faq-icon" aria-hidden="true">+</span>
+        </button>
+        <div class="faq-answer" id="faq-a4" role="region">
+          <div class="faq-answer-inner">
+            Data tersimpan di komputer kamu sendiri — bukan di cloud pihak ketiga. Artinya kamu yang pegang penuh kendali atas data perusahaan. Tidak ada yang bisa mengakses data kamu tanpa izin dari komputer kamu sendiri. Disarankan untuk melakukan backup rutin ke drive eksternal atau cloud pilihanmu sendiri.
+          </div>
+        </div>
+      </div>
+
+      <div class="faq-item" role="listitem">
+        <button class="faq-question" aria-expanded="false" aria-controls="faq-a5">
+          Kalau salah input, bagaimana cara koreksinya?
+          <span class="faq-icon" aria-hidden="true">+</span>
+        </button>
+        <div class="faq-answer" id="faq-a5" role="region">
+          <div class="faq-answer-inner">
+            Ada panduan koreksi transaksi di video materi. Jika masih bingung setelah nonton, kamu bisa tanya langsung di grup support — dijawab, bukan hanya dibaca. Kesalahan input di sistem akuntansi adalah hal yang umum dan bisa dikoreksi dengan prosedur yang benar.
+          </div>
+        </div>
+      </div>
+
+      <div class="faq-item" role="listitem">
+        <button class="faq-question" aria-expanded="false" aria-controls="faq-a6">
+          Apakah cocok untuk ekspedisi yang pakai armada mitra/sewa?
+          <span class="faq-icon" aria-hidden="true">+</span>
+        </button>
+        <div class="faq-answer" id="faq-a6" role="region">
+          <div class="faq-answer-inner">
+            Ya, cocok. Setiap ritase atau trip bisa dicatat sebagai Project tersendiri, termasuk biaya ke sopir mitra, biaya sewa truk, atau bagi hasil. Kamu tetap bisa melihat laba per trip meskipun tidak semua truk milik sendiri. Jika ada konfigurasi khusus, bisa didiskusikan di grup support.
+          </div>
+        </div>
+      </div>
+
+      <div class="faq-item" role="listitem">
+        <button class="faq-question" aria-expanded="false" aria-controls="faq-a7">
+          Bagaimana cara mendapat file setelah bayar?
+          <span class="faq-icon" aria-hidden="true">+</span>
+        </button>
+        <div class="faq-answer" id="faq-a7" role="region">
+          <div class="faq-answer-inner">
+            Setelah pembayaran berhasil, kamu akan mendapat akses ke file instalasi, materi video, template, dan link grup support. Pengiriman melalui email atau WhatsApp sesuai data yang kamu isi saat checkout. Jika dalam 1×24 jam belum menerima, hubungi kami langsung via WhatsApp.
+          </div>
+        </div>
+      </div>
+
+    </div><!-- /.faq-list -->
+  </div>
+</section>
+
+<!-- ============================================================
+     14. CTA PENUTUP
+     ============================================================ -->
+<section id="cta-final" aria-labelledby="cta-heading">
+  <div class="container">
+    <div class="fade-in">
+      <span class="section-label" style="margin-bottom:16px">Ambil Keputusan Sekarang</span>
+      <h2 id="cta-heading">Tahu Untung Per Truk Mulai Hari Ini</h2>
+      <p>Bukan besok, bukan bulan depan. Hari ini — dengan Rp145.000 dan satu langkah checkout.</p>
+      <div class="cta-final-buttons">
+        <a href="https://lynk.id/rapiin/qgwpvlrd8ze3/checkout" id="final-btn-checkout" class="btn btn-primary btn-lg" style="max-width:420px;width:100%" aria-label="Checkout harga promo Rp145.000">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="1" y="3" width="15" height="13" rx="2"/><polygon points="16 8 20 8 23 11 23 16 16 16 16 8"/><circle cx="5.5" cy="18.5" r="2.5"/><circle cx="18.5" cy="18.5" r="2.5"/></svg>
+          Amankan Harga Rp145.000 Sekarang
+        </a>
+        <a href="#" id="final-btn-wa" class="btn btn-wa" data-wa target="_blank" rel="noopener" style="max-width:420px;width:100%" aria-label="Tanya dulu via WhatsApp">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg>
+          Tanya Dulu via WhatsApp
+        </a>
+        <p class="cta-scarcity-note">⚠ Harga naik setelah 30 pembeli pertama</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============================================================
+     FOOTER
+     ============================================================ -->
+<footer id="footer" role="contentinfo">
+  <div class="container">
+    <div class="footer-brand">Fina Trucking</div>
+    <div class="footer-wa">
+      Hubungi: <a href="#" id="footer-wa-link" data-wa target="_blank" rel="noopener" aria-label="WhatsApp Fina Trucking">WhatsApp Kami</a>
+    </div>
+    <p>
+      ⚠ Angka-angka yang ditampilkan dalam mockup dan contoh pada halaman ini adalah ilustrasi semata dan bukan representasi hasil keuangan aktual. Hasil penggunaan produk dapat berbeda-beda tergantung kondisi usaha masing-masing.
+    </p>
+    <p style="margin-top:6px;font-size:0.75rem">&copy; Fina Trucking. Hak Cipta Dilindungi.</p>
+  </div>
+</footer>
+
+<!-- ============================================================
+     STICKY CTA BAR (mobile)
+     ============================================================ -->
+<div id="sticky-cta" role="complementary" aria-label="Tombol checkout cepat">
+  <div class="sticky-price">
+    <span class="sticky-price-label">Harga promo</span>
+    <span class="sticky-price-amount">Rp145.000</span>
+  </div>
+  <a href="https://lynk.id/rapiin/qgwpvlrd8ze3/checkout" id="sticky-btn-checkout" class="btn btn-primary" aria-label="Checkout harga Rp145.000">
+    Amankan Harga Ini
+  </a>
+  <a href="#" id="sticky-btn-wa" class="btn btn-wa" data-wa target="_blank" rel="noopener" aria-label="WhatsApp" style="flex:0;padding:0 14px">
+    <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg>
+    <span class="sr-only">WhatsApp</span>
+  </a>
+</div>
+
+<!-- ============================================================
+     JAVASCRIPT
+     ============================================================ -->
+<script>
+/* ===== CONFIG — ubah di sini, tidak perlu sentuh kode lain ===== */
+const CONFIG = {
+  pixelId:          "4585765105000870",          // ID Meta Pixel
+  testEventCode:    "TEST35357",                 // Kode Uji Peristiwa Meta Events Manager
+  checkoutUrl:      "https://lynk.id/rapiin/qgwpvlrd8ze3/checkout",
+  whatsappNumber:   "6281386581698",             // Format internasional tanpa tanda +
+  promoEndDate:     "2026-12-31T23:59:00+07:00",
+  slotsTotal:       30,
+  slotsTaken:       7,                           // 7 slot sudah membeli
+  demoVideoUrl:     "https://www.youtube.com/embed/4pNcVZaWI-8"
+};
+
+// Pastikan Meta Pixel terinisialisasi
+if (CONFIG.pixelId && typeof fbq === 'function') {
+  fbq('init', CONFIG.pixelId);
+}
+
+/* ===== UTM PASS-THROUGH ===== */
+function getUtmParams() {
+  const params = new URLSearchParams(window.location.search);
+  const utmKeys = ['utm_source','utm_medium','utm_campaign','utm_content','utm_term'];
+  const result = new URLSearchParams();
+  utmKeys.forEach(k => { if (params.has(k)) result.set(k, params.get(k)); });
+  return result.toString();
+}
+
+function appendUtm(url) {
+  if (!url || url === '#') return url;
+  const utms = getUtmParams();
+  if (!utms) return url;
+  return url + (url.includes('?') ? '&' : '?') + utms;
+}
+
+function buildCheckoutUrl() {
+  var url = (CONFIG.checkoutUrl || '').trim();
+  // Wajib HTTPS untuk mencegah loop redirect HTTP->HTTPS yang memicu error saat tombol Back ditekan
+  if (url.startsWith('http://')) {
+    url = 'https://' + url.slice(7);
+  }
+  return appendUtm(url);
+}
+
+/* ===== KODE REF IKLAN WHATSAPP ===== */
+function sanitizeRef(val) {
+  if (typeof val !== 'string') return '';
+  return val.replace(/[^A-Za-z0-9_-]/g, '').slice(0, 10);
+}
+
+function extractRefFromQuery(queryStr) {
+  if (!queryStr) return null;
+  var clean = queryStr.charAt(0) === '?' ? queryStr.slice(1) : queryStr;
+  if (!clean) return null;
+
+  var foundRef = null;
+  var foundSrc = null;
+
+  // Gunakan URLSearchParams bila tersedia, fallback parser manual untuk WebView lama
+  try {
+    var params = new URLSearchParams(clean);
+    params.forEach(function(value, key) {
+      var k = String(key).toLowerCase();
+      if (k === 'ref' && foundRef === null) foundRef = value;
+      if (k === 'src' && foundSrc === null) foundSrc = value;
+    });
+  } catch (e) {
+    var pairs = clean.split('&');
+    for (var i = 0; i < pairs.length; i++) {
+      var part = pairs[i];
+      if (!part) continue;
+      var eqIdx = part.indexOf('=');
+      var rawKey = eqIdx >= 0 ? part.slice(0, eqIdx) : part;
+      var rawVal = eqIdx >= 0 ? part.slice(eqIdx + 1) : '';
+      var key = rawKey.toLowerCase();
+      var val = rawVal;
+      try { key = decodeURIComponent(rawKey.replace(/\+/g, ' ')).toLowerCase(); } catch (err) {}
+      try { val = decodeURIComponent(rawVal.replace(/\+/g, ' ')); } catch (err) {}
+      if (key === 'ref' && foundRef === null) foundRef = val;
+      if (key === 'src' && foundSrc === null) foundSrc = val;
+    }
+  }
+
+  if (foundRef !== null && foundRef !== '') return foundRef;
+  if (foundSrc !== null && foundSrc !== '') return foundSrc;
+  if (foundRef !== null || foundSrc !== null) return '';
+  return null;
+}
+
+function getQueryCandidates() {
+  var sources = [];
+
+  // 1. Query string utama halaman saat ini
+  try { if (window.location && window.location.search) sources.push(window.location.search); } catch (e) {}
+
+  // 2. Query string di dalam hash (mis. #/?ref=5 atau #harga?ref=5)
+  try {
+    var h = window.location && window.location.hash ? window.location.hash : '';
+    var qIdx = h.indexOf('?');
+    if (qIdx >= 0) sources.push(h.slice(qIdx + 1));
+  } catch (e) {}
+
+  // 3. Jika LP berjalan di dalam iframe same-origin
+  try {
+    if (window.top && window.top !== window && window.top.location && window.top.location.search) {
+      sources.push(window.top.location.search);
+    }
+  } catch (e) {}
+  try {
+    if (window.parent && window.parent !== window && window.parent.location && window.parent.location.search) {
+      sources.push(window.parent.location.search);
+    }
+  } catch (e) {}
+
+  // 4. Fallback dari document.referrer (jika iframe cross-origin / redirect menyisakan query di referrer)
+  try {
+    if (document.referrer) {
+      var refQIdx = document.referrer.indexOf('?');
+      if (refQIdx >= 0) {
+        var refQuery = document.referrer.slice(refQIdx + 1).split('#')[0];
+        if (refQuery) sources.push(refQuery);
+      }
+    }
+  } catch (e) {}
+
+  return sources;
+}
+
+function getAdRef() {
+  var STORAGE_KEY = 'fina_trucking_ad_ref';
+  var ref = '';
+
+  var sources = getQueryCandidates();
+  for (var i = 0; i < sources.length; i++) {
+    var raw = extractRefFromQuery(sources[i]);
+    if (raw !== null) {
+      ref = sanitizeRef(raw) || '0';
+      try {
+        sessionStorage.setItem(STORAGE_KEY, ref);
+      } catch (e) {}
+      return ref;
+    }
+  }
+
+  try {
+    var stored = sessionStorage.getItem(STORAGE_KEY);
+    if (stored) {
+      ref = sanitizeRef(stored);
+    }
+  } catch (e) {}
+
+  return ref || '0';
+}
+
+function buildWaMessage(ref) {
+  return (
+    'Halo, Kak. Saya tertarik dengan Fina Trucking (Ref:' + ref + ').\n\n' +
+    'Saya ingin mengetahui lebih lanjut mengenai software akuntansi untuk bisnis trucking ini, terutama fitur analisis laba rugi per kontrak, ritase, dan kendaraan.\n\n' +
+    'Boleh minta informasi harga dan video demonya?\n\n' +
+    'Terima kasih.'
+  );
+}
+
+function buildWaUrl() {
+  var ref = getAdRef();
+  var message = buildWaMessage(ref);
+  return 'https://wa.me/' + CONFIG.whatsappNumber + '?text=' + encodeURIComponent(message);
+}
+
+/* ===== META PIXEL HELPER ===== */
+// Event manual:
+//   Contact & ClickWhatsApp → klik tombol WhatsApp
+//   AddToCart               → klik tombol Checkout
+// ViewContent, InitiateCheckout, Purchase ditangani otomatis oleh lynk.id
+function pixelEvent(name, params) {
+  if (typeof fbq === 'function') {
+    var p = params || {};
+    if (CONFIG.testEventCode) {
+      p.test_event_code = CONFIG.testEventCode;
+      fbq('track', name, p, { test_event_code: CONFIG.testEventCode });
+    } else {
+      fbq('track', name, p);
+    }
+  }
+}
+
+function pixelCustom(name, params) {
+  if (typeof fbq === 'function') {
+    var p = params || {};
+    if (CONFIG.testEventCode) {
+      p.test_event_code = CONFIG.testEventCode;
+      fbq('trackCustom', name, p, { test_event_code: CONFIG.testEventCode });
+    } else {
+      fbq('trackCustom', name, p);
+    }
+  }
+}
+
+/* ===== TRACKING PIXEL WHATSAPP ===== */
+function trackWhatsAppClick(buttonId) {
+  if (typeof fbq !== 'function') return;
+  var data = {
+    content_name: 'WhatsApp Fina Trucking',
+    content_category: 'Customer Support',
+    button_id: buttonId || 'wa-button',
+    ref: getAdRef()
+  };
+  // 1. Standard Event Meta Ads: Contact
+  pixelEvent('Contact', data);
+  // 2. Custom Event Meta Ads: ClickWhatsApp
+  pixelCustom('ClickWhatsApp', data);
+}
+
+/* ===== CHECKOUT HANDLER — track AddToCart ===== */
+function handleCheckout(e) {
+  e.preventDefault();
+  pixelEvent('AddToCart', {
+    content_name: 'Fina Trucking',
+    content_type: 'product',
+    value:        145000,
+    currency:     'IDR'
+  });
+  var targetUrl = buildCheckoutUrl();
+  setTimeout(function() {
+    window.location.assign(targetUrl);
+  }, 100);
+}
+
+/* ===== WHATSAPP HANDLER — track Contact & ref ===== */
+function handleWa() {
+  var btnId = this.id || 'wa-button';
+  this.href = buildWaUrl();
+  trackWhatsAppClick(btnId);
+}
+
+function initWaButtons() {
+  var currentWaUrl = buildWaUrl();
+  document.querySelectorAll('[data-wa]').forEach(function(el) {
+    el.href = currentWaUrl;
+    el.removeEventListener('click', handleWa);
+    el.addEventListener('click', handleWa);
+  });
+}
+
+// Jalankan segera saat script dimuat (tanpa menunggu DOMContentLoaded selesai)
+initWaButtons();
+
+/* ===== WIRE UP BUTTONS ===== */
+document.addEventListener('DOMContentLoaded', function() {
+
+  var currentCheckoutUrl = buildCheckoutUrl();
+
+  // Checkout buttons: sinkronkan href dan event listener
+  ['hero-btn-checkout','value-btn-checkout','scarcity-btn-checkout','final-btn-checkout','sticky-btn-checkout']
+    .forEach(function(id) {
+      var el = document.getElementById(id);
+      if (el) {
+        el.href = currentCheckoutUrl;
+        el.addEventListener('click', handleCheckout);
+      }
+    });
+
+  // WA buttons: sinkronkan href dan event listener via [data-wa]
+  initWaButtons();
+
+  /* ===== BFCACHE (BACK-FORWARD CACHE) HANDLER ===== */
+  window.addEventListener('pageshow', function(event) {
+    // Saat user kembali via tombol back browser
+    var refreshedCheckoutUrl = buildCheckoutUrl();
+    ['hero-btn-checkout','value-btn-checkout','scarcity-btn-checkout','final-btn-checkout','sticky-btn-checkout']
+      .forEach(function(id) {
+        var el = document.getElementById(id);
+        if (el) el.href = refreshedCheckoutUrl;
+      });
+    initWaButtons();
+  });
+
+  /* ===== SCARCITY PROGRESS BAR ===== */
+  var taken = Math.min(Math.max(CONFIG.slotsTaken, 0), CONFIG.slotsTotal);
+  var total = CONFIG.slotsTotal;
+  var pct   = total > 0 ? (taken / total * 100) : 0;
+  var fill  = document.getElementById('progress-fill');
+  var aria  = document.getElementById('progress-bar-aria');
+  if (fill)  fill.style.width = pct + '%';
+  if (aria)  aria.setAttribute('aria-valuenow', taken);
+  var takenEl = document.getElementById('slots-taken-display');
+  var leftEl  = document.getElementById('slots-left-display');
+  if (takenEl) takenEl.textContent = taken;
+  if (leftEl)  leftEl.textContent  = (total - taken);
+
+  /* ===== DEMO VIDEO — klik thumbnail → autoplay iframe YouTube ===== */
+  window.playDemo = function() {
+    var overlay   = document.getElementById('video-overlay');
+    var container = document.getElementById('video-container');
+    if (!overlay || !container) return;
+
+    var videoId = '4pNcVZaWI-8';
+    var iframe   = document.createElement('iframe');
+    iframe.src   = 'https://www.youtube.com/embed/' + videoId
+                 + '?autoplay=1&rel=0&modestbranding=1&playsinline=1';
+    iframe.style.cssText = 'position:absolute;inset:0;width:100%;height:100%;border:none;border-radius:inherit;z-index:10;';
+    iframe.allow         = 'accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share';
+    iframe.allowFullscreen = true;
+    iframe.title         = 'Demo Fina Trucking';
+    container.appendChild(iframe);
+
+    // Sembunyikan overlay setelah iframe ditambahkan
+    overlay.style.display = 'none';
+  };
+
+  /* ViewContent, InitiateCheckout, Purchase tidak di-fire dari sini —
+     sudah ditangani otomatis oleh lynk.id */
+
+  /* ===== STICKY CTA (show after hero) ===== */
+  var sticky   = document.getElementById('sticky-cta');
+  var hero     = document.getElementById('hero');
+  var ctaFinal = document.getElementById('cta-final');
+  if (sticky && hero) {
+    var observer = new IntersectionObserver(function(entries) {
+      entries.forEach(function(entry) {
+        // Show sticky when hero leaves viewport
+        if (!entry.isIntersecting) sticky.classList.add('visible');
+        else                       sticky.classList.remove('visible');
+      });
+    }, { threshold: 0.1 });
+    observer.observe(hero);
+
+    // Hide sticky when final CTA section is visible
+    if (ctaFinal) {
+      var finalObserver = new IntersectionObserver(function(entries) {
+        entries.forEach(function(entry) {
+          if (entry.isIntersecting) sticky.classList.remove('visible');
+        });
+      }, { threshold: 0.4 });
+      finalObserver.observe(ctaFinal);
+    }
+  }
+
+  /* ===== FADE-IN ON SCROLL ===== */
+  var fadeEls = document.querySelectorAll('.fade-in');
+  if ('IntersectionObserver' in window) {
+    var fadeObserver = new IntersectionObserver(function(entries) {
+      entries.forEach(function(entry) {
+        if (entry.isIntersecting) {
+          entry.target.classList.add('visible');
+          fadeObserver.unobserve(entry.target);
+        }
+      });
+    }, { threshold: 0.08 });
+    fadeEls.forEach(function(el) { fadeObserver.observe(el); });
+  } else {
+    fadeEls.forEach(function(el) { el.classList.add('visible'); });
+  }
+
+  /* ===== FAQ ACCORDION ===== */
+  document.querySelectorAll('.faq-question').forEach(function(btn) {
+    btn.addEventListener('click', function() {
+      var item   = btn.closest('.faq-item');
+      var isOpen = item.classList.contains('open');
+      // Close all
+      document.querySelectorAll('.faq-item').forEach(function(i) {
+        i.classList.remove('open');
+        i.querySelector('.faq-question').setAttribute('aria-expanded', 'false');
+      });
+      // Open clicked if was closed
+      if (!isOpen) {
+        item.classList.add('open');
+        btn.setAttribute('aria-expanded', 'true');
+      }
+    });
+  });
+
+}); // end DOMContentLoaded
+
+/* ===== COUNTDOWN TIMER ===== */
+(function() {
+  function pad(n) { return String(n).padStart(2, '0'); }
+
+  function tick() {
+    var now  = new Date().getTime();
+    var end  = new Date(CONFIG.promoEndDate).getTime();
+    var diff = end - now;
+
+    if (diff <= 0) {
+      document.getElementById('cd-h').textContent = '00';
+      document.getElementById('cd-m').textContent = '00';
+      document.getElementById('cd-s').textContent = '00';
+      return;
+    }
+
+    var h = Math.floor(diff / 3600000);
+    var m = Math.floor((diff % 3600000) / 60000);
+    var s = Math.floor((diff % 60000) / 1000);
+
+    // Show days if more than 24h
+    if (h >= 24) {
+      var d = Math.floor(h / 24);
+      h = h % 24;
+      document.getElementById('cd-h').textContent = pad(d) + 'h ' + pad(h);
+    } else {
+      document.getElementById('cd-h').textContent = pad(h);
+    }
+    document.getElementById('cd-m').textContent = pad(m);
+    document.getElementById('cd-s').textContent = pad(s);
+  }
+
+  tick();
+  setInterval(tick, 1000);
+})();
+</script>
+
+</body>
+</html>
